@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shweta Kumari | Web Developer Portfolio</title>
+    <!-- Google Font: Inter (Used for professional look) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- 1. Header / Navbar (Enhanced with Blur Effect and Pill Highlight) -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <!-- Logo with Icon -->
+            <a href="#home" class="logo"><i class="fas fa-code"></i> Shweta Kumari</a>
+            <nav id="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <!-- ACTION REQUIRED: Update this with your actual resume PDF link -->
+                <a href="https://drive.google.com/file/d/12f80Y-qw2rTOL7gBZYNUM-z15qUsPdC5/view?usp=sharing" target="_blank" class="btn btn-primary resume-btn">Resume (PDF)</a>
+            </nav>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <!-- 2. Home / Hero Section: Only Name and Image as requested -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                
+                <!-- Image Side (Left) -->
+                <div class="hero-image">
+                    <!-- ACTION REQUIRED: Replace the placeholder image URL with your actual professional photo link -->
+                    <img src="image copy 2.png" alt="Shweta Kumari Profile Photo">
+                </div>
+                
+                <!-- Text/Info Side (Right) -->
+                <div class="hero-text">
+                    <h1>Shweta Kumari</h1>
+                    <p class="tagline">Web Development </p>
+                    <p style="margin-top: 15px; font-size: 1.1rem; color: var(--text-color);">Eager to contribute and grow as a  Web Developer ।</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. About Me Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <h2>About Me</h2>
+                <p class="lead">I am a dedicated and motivated learner with a strong foundation in HTML, CSS, and JavaScript. Currently studying Web Development at Navgurukul, I am passionate about creating responsive, engaging, and user-friendly interfaces।</p>
+                
+                <div class="about-grid">
+                    <!-- Professional Goal -->
+                    <div class="about-card">
+                        <h3>Professional Goal</h3>
+                        <p>Seeking a  role where I can apply my foundational skills in front-end technologies. I am committed to continuous learning, quickly adapting to new frameworks, and contributing meaningfully to team projects and collaborative environments।</p>
+                    </div>
+                    <!-- Education Card -->
+                    <div class="about-card">
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <h4>Bachelor of Computer Applications (BCA) - First Year</h4>
+                            <p>Indira Gandhi National Open University (IGNOU) | <span class="date">2025 - 2028 (Ongoing)</span></p>
+                        </div>
+                        <div class="education-item">
+                            <h4>12th Grade (Intermediate)</h4>
+                            <p>Uchh Madhyamic Vidyalaya masangaon | <span class="date">Completed in 2025</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Skill Card -->
+                <div class="experience-typing">
+                    <h3>Key Skill: Typing Proficiency</h3>
+                    <p>A highly proficient typist with excellent speed, accuracy, and attention to detail. This skill ensures efficiency in complex coding and data management tasks।</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section (Separate Cards) -->
+        <section id="skills" class="section-padding bg-light">
+            <div class="container">
+                <h2>Skills & Expertise</h2>
+                <div class="skills-container">
+                    
+                    <!-- Skill Card 1: HTML & CSS (First Box/Card) -->
+                    <div class="skill-category">
+                        <h3><i class="fas fa-laptop-code"></i> HTML & CSS Mastery</h3>
+                        <div class="skill-bar-item">
+                            <p>HTML5 & Semantic Markup</p>
+                            <div class="bar-fill" style="width: 95%;"></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <p>CSS3, Flexbox & Grid Layouts</p>
+                            <div class="bar-fill" style="width: 90%;"></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <p>Responsive & Adaptive Design</p>
+                            <div class="bar-fill" style="width: 85%;"></div>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--secondary-color); margin-top: 15px;">Focus on clean, structured, and accessible code।</p>
+                    </div>
+
+                    <!-- Skill Card 2: JavaScript (Second Box/Card) -->
+                    <div class="skill-category">
+                        <h3><i class="fab fa-js-square"></i> Core JavaScript Logic</h3>
+                        <div class="skill-bar-item">
+                            <p>Core JS Fundamentals (ES6+)</p>
+                            <div class="bar-fill" style="width: 80%;"></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <p>DOM Manipulation & Events</p>
+                            <div class="bar-fill" style="width: 75%;"></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <p>Asynchronous Operations (Fetch/Promises)</p>
+                            <div class="bar-fill" style="width: 65%;"></div>
+                        </div>
+                         <p style="font-size: 0.9rem; color: var(--secondary-color); margin-top: 15px;">Building interactive features and handling user input।</p>
+                    </div>
+                    
+                     <!-- Skill Card 3: Tools and Soft Skills (Third Box/Card) -->
+                    <div class="skill-category">
+                        <h3><i class="fas fa-tools"></i> Tools & Soft Skills</h3>
+                        <div class="skill-bar-item" style="margin-bottom: 0;">
+                            <p>Git / GitHub (Version Control)</p>
+                            <div class="bar-fill" style="width: 70%;"></div>
+                        </div>
+                        <ul class="soft-skills-list">
+                            <li><i class="fas fa-comments"></i> Communication (Hindi & English)</li>
+                            <li><i class="fas fa-running"></i> Quick Adaptability & Learning</li>
+                            <li><i class="fas fa-lightbulb"></i> Problem-Solving</li>
+                            <li><i class="fas fa-check-circle"></i> Attention to Detail</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+   <section id="projects" class="section-padding">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <img src="https://placehold.co/400x200/3a3a3a/7f73ff?text=Rock+Paper+Scissors" alt="Rock Paper Scissors Game Screenshot">
+                        <h3>Rock-Paper-Scissors Web Game</h3>
+                        <p class="tech-used">HTML | CSS | JavaScript</p>
+                        <ul>
+                            <li>Developed an interactive game by implementing core JavaScript logic for user-vs-AI (Computer) rounds।</li>
+                            <li>Designed real-time score tracking and display to provide instant user feedback।</li>
+                            <li>Utilized CSS to ensure a smooth, engaging interface।</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://charming-churros-93ea0f.netlify.app/" target="_blank" class="btn-project demo">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <img src="https://placehold.co/400x200/585858/ff9900?text=Wix+Restaurant+Website" alt="Wix Restaurant Website Screenshot">
+                        <h3>Restaurant Website (Wix)</h3>
+                        <p class="tech-used">Wix Platform | Design Principles | SEO Optimization</p>
+                        <ul>
+                            <li>Created a fully functional, visually appealing restaurant website using the Wix platform for easy client management।</li>
+                            <li>Implemented online menu features, reservation forms, and contact maps for enhanced user experience।</li>
+                            <li>Focused on intuitive navigation** and modern design aesthetics to attract and retain customers।</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://shwetakumari24.wixsite.com/delicious-meals-se-1" target="_blank" class="btn-project demo">View Live Site <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <img src="https://placehold.co/400x200/3a3a3a/00eeff?text=Figma+Travel+UI" alt="Figma Travel Website Mockup Screenshot">
+                        <h3>Travel Website UI/UX Mockup</h3>
+                        <p class="tech-used">Figma | UI/UX Design | Prototyping</p>
+                        <ul>
+                            <li>Designed a travel agency website user interface (UI) and user experience (UX) in Figma।</li>
+                            <li>Developed detailed wireframes and high-fidelity mockups for desktop and mobile views, focusing on clarity and conversion।</li>
+                            <li>Created an interactive prototype to demonstrate user flow for booking and destination browsing।</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://curry-taupe-15257557.figma.site/" target="_blank" class="btn-project demo">View Figma Prototype <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="section-padding bg-light">
+            <div class="container contact-container">
+                <h2>Get In Touch</h2>
+                <p class="lead">I am seeking opportunities to learn and grow। Feel free to connect via social media or email me directly!</p>
+                
+                <div class="contact-links">
+                    <!-- Contact Links -->
+                    <a href="mailto:shwetakumari24@navgurukul.org" class="contact-link"><i class="fas fa-envelope"></i> shwetakumari24@navgurukul.org</a>
+                    <a href="https://www.linkedin.com/feed/" target="_blank" class="contact-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/getupcloud" target="_blank" class="contact-link"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form" onsubmit="console.log('Form submission attempted. Using console log instead of alert।'); return false;">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-note">*Note: This form is visual only। Please use the email link above to contact me।</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Very Dark Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Shweta Kumari। Front-End Portfolio।</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
